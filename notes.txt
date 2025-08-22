@@ -1,0 +1,6 @@
+thers are 4 types of databases:
+
+1. Relational databases
+2. No SQL databases
+3. Graph databases
+4. Key value databases
